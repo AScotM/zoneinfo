@@ -1,0 +1,42 @@
+ZONEINFO / DISTRIBUTED TIME FORENSICS
+version 3.0.0  |  hosts 1  |  elapsed 0.12s
+
+FLEET OVERVIEW
+HOST          STATE  TIMEZONE  UTC    SYNC  CHRONY  OFFSET(s)  ERROR(±s)
+------------  -----  --------  -----  ----  ------  ---------  ---------
+01bbe7cb3c53  UP     Etc/UTC   +0000  ?     ?       +0.00157   0.00195  
+
+LUNAR / CLOCK DEVIATION
+01bbe7cb3c53             ........................     +1.565 ms  +/- 1.945 ms
+
+FINDINGS
+ WARNING  SYNC_UNKNOWN           01bbe7cb3c53: synchronization state unavailable
+    INFO  PARTIAL_DATA           01bbe7cb3c53: system synchronization status unavailable
+
+HOST / 01bbe7cb3c53
+  target=localhost transport=local reachable=True elapsed=0.107s
+  operating system     Debian GNU/Linux 13 (trixie)
+  kernel               Linux 6.18.64
+  timezone             Etc/UTC
+  timezone source      localtime symlink
+  UTC offset           +0000
+  abbreviation         UTC
+  localtime target     /usr/share/zoneinfo/Etc/UTC
+  localtime sha256     8b85846791ab2c8a5463c83a5be3c043e2570d7448434d41398969ed47e3e6f2
+  tzdata package       2025b-4+deb13u1
+  NTP enabled          ?
+  synchronized         ?
+  RTC local            ?
+  chronyd active       ?
+  estimated offset     +0.001565456s ±0.001945336s (minimum RTT sample)
+  clocksource              tsc
+  available_clocksources   tsc kvm-clock acpi_pm
+  virtualization           container-other
+  rtc_date                 -
+  rtc_time                 -
+  zoneinfo_sha256          -
+  TZIF / 2 / transitions 0
+  future rule          UTC0
+
+Clock estimates use midpoint timing and an RTT/2 uncertainty bound.
+This is not a replacement for chrony measurements or an NTP protocol implementation.
