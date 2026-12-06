@@ -7,7 +7,7 @@ Read-only Linux timezone and clock diagnostics for local systems and SSH fleets.
 ```sh
 python3 main.py
 python3 main.py --show-sources --show-samples
-python3 main.py localhost machine01 machine02 --ssh-user dodger
+python3 main.py localhost machine01 machine02 --ssh-user user
 python3 main.py --hosts-file hosts.txt --workers 4 --samples 3
 python3 main.py --json-file baseline.json
 python3 main.py --baseline baseline.json --csv-file report.csv --prometheus-file zoneinfo.prom
